@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "process-autopsy-analyzer"
+version = "0.1.0"
+description = "Internal process autopsy analyzer"
+authors = ["Codex <codex@example.com>"]
+readme = "README.md"
+packages = [{ include = "process_autopsy_analyzer" }]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+streamlit = "^1.35.0"
+pandas = "^2.2.2"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.2.2"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
